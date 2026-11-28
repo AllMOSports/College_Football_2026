@@ -1,5 +1,5 @@
 {
-  "last_updated": "November 26, 2026 at 11:18 PM",
+  "last_updated": "November 28, 2026 at 09:54 PM",
   "season": 2026,
   "weeks": [
     1,
@@ -18,8 +18,8 @@
     14,
     15
   ],
-  "league_average": 26.41,
-  "home_field": 2.39,
+  "league_average": 26.37,
+  "home_field": 2.51,
   "fit_converged": true,
   "conference": "FBS Independents",
   "teams": [
@@ -29,14 +29,14 @@
       "team_id": "87",
       "abbreviation": "ND",
       "conference": "FBS Independents",
-      "record": "10-1",
-      "games": 11,
-      "ovr_rating": 43.24,
-      "off_rating": 20.58,
+      "record": "11-1",
+      "games": 12,
+      "ovr_rating": 44.17,
+      "off_rating": 21.76,
       "off_rank": 1,
-      "def_rating": 22.66,
+      "def_rating": 22.41,
       "def_rank": 1,
-      "sos": 25.11,
+      "sos": 24.51,
       "sos_rank": 1
     },
     {
@@ -45,14 +45,14 @@
       "team_id": "41",
       "abbreviation": "CONN",
       "conference": "FBS Independents",
-      "record": "6-5",
-      "games": 11,
-      "ovr_rating": 22.95,
-      "off_rating": 14.02,
+      "record": "7-5",
+      "games": 12,
+      "ovr_rating": 22.66,
+      "off_rating": 12.76,
       "off_rank": 2,
-      "def_rating": 8.93,
+      "def_rating": 9.9,
       "def_rank": 2,
-      "sos": 11.04,
+      "sos": 10.68,
       "sos_rank": 2
     }
   ]

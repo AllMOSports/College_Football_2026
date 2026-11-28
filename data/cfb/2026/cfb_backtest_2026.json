@@ -1,68 +1,68 @@
 {
-  "last_updated": "November 26, 2026 at 11:18 PM",
+  "last_updated": "November 28, 2026 at 09:54 PM",
   "note": "Graded against the last line logged before kickoff. About 52.4% is needed to break even at -110.",
   "spread": {
     "High": {
-      "wins": 7,
-      "losses": 9,
+      "wins": 10,
+      "losses": 12,
       "pushes": 0,
-      "win_pct": 0.438
+      "win_pct": 0.455
     },
     "Medium": {
-      "wins": 8,
-      "losses": 10,
-      "pushes": 0,
-      "win_pct": 0.444
-    },
-    "Low": {
-      "wins": 12,
-      "losses": 13,
-      "pushes": 1,
-      "win_pct": 0.48
-    },
-    "Pass": {
       "wins": 11,
       "losses": 13,
       "pushes": 0,
       "win_pct": 0.458
     },
-    "All": {
-      "wins": 38,
-      "losses": 45,
+    "Low": {
+      "wins": 18,
+      "losses": 15,
       "pushes": 1,
-      "win_pct": 0.458
+      "win_pct": 0.545
+    },
+    "Pass": {
+      "wins": 16,
+      "losses": 16,
+      "pushes": 1,
+      "win_pct": 0.5
+    },
+    "All": {
+      "wins": 55,
+      "losses": 56,
+      "pushes": 2,
+      "win_pct": 0.495
     }
   },
   "total": {
     "High": {
-      "wins": 4,
-      "losses": 6,
+      "wins": 6,
+      "losses": 8,
+      "pushes": 0,
+      "win_pct": 0.429
+    },
+    "Medium": {
+      "wins": 14,
+      "losses": 9,
+      "pushes": 0,
+      "win_pct": 0.609
+    },
+    "Low": {
+      "wins": 12,
+      "losses": 18,
       "pushes": 0,
       "win_pct": 0.4
     },
-    "Medium": {
-      "wins": 12,
-      "losses": 6,
-      "pushes": 0,
-      "win_pct": 0.667
-    },
-    "Low": {
-      "wins": 7,
-      "losses": 15,
-      "pushes": 0,
-      "win_pct": 0.318
-    },
     "Pass": {
-      "wins": 16,
-      "losses": 18,
+      "wins": 22,
+      "losses": 24,
       "pushes": 0,
-      "win_pct": 0.471
+      "win_pct": 0.478
     },
     "All": {
-      "wins": 39,
-      "losses": 45,
+      "wins": 54,
+      "losses": 59,
       "pushes": 0,
-      "win_pct": 0.464
+      "win_pct": 0.478
     }
   }
 }

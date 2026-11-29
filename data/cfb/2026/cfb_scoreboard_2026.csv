@@ -79,7 +79,7 @@ Date,Home Team,Home Score,Away Team,Away Score,Neutral Site,ESPN Event ID
 2026-09-05,Troy,24,Sam Houston,21,False,401870763
 2026-09-05,Mississippi State,62,UL Monroe,13,False,401856662
 2026-09-05,Virginia Tech,73,VMI,3,False,401858211
-2026-09-05,Louisiana Tech [2348],80,Northwestern State,6,False,401869129
+2026-09-05,Louisiana Tech,80,Northwestern State,6,False,401869129
 2026-09-05,Florida,66,Florida Atlantic,21,False,401856637
 2026-09-05,Middle Tennessee,38,Murray State,14,False,401867866
 2026-09-06,Maryland,62,Hampton,0,False,401858427
@@ -218,7 +218,7 @@ Date,Home Team,Home Score,Away Team,Away Score,Neutral Site,ESPN Event ID
 2026-09-12,Notre Dame,52,Rice,0,False,401859184
 2026-09-12,Indiana,55,Howard,0,False,401858439
 2026-09-12,Oklahoma State,39,Oregon,31,False,401856782
-2026-09-12,LSU,45,Louisiana Tech [2348],14,False,401867796
+2026-09-12,LSU,45,Louisiana Tech,14,False,401867796
 2026-09-12,Ole Miss,41,Charlotte,9,False,401856676
 2026-09-12,Texas A&M,48,Arizona State,20,False,401856683
 2026-09-12,Michigan,17,Oklahoma,10,False,401856679
@@ -381,7 +381,7 @@ Date,Home Team,Home Score,Away Team,Away Score,Neutral Site,ESPN Event ID
 2026-09-19,Massachusetts,36,Stonehill,14,False,401866424
 2026-09-19,Duke,35,Stanford,7,False,401858231
 2026-09-19,Liberty,51,Ball State,15,False,401866422
-2026-09-19,Baylor,36,Louisiana Tech [2348],19,False,401867804
+2026-09-19,Baylor,36,Louisiana Tech,19,False,401867804
 2026-09-19,UL Monroe,35,SE Louisiana,38,False,401868317
 2026-09-19,South Carolina,34,Mississippi State,41,False,401856691
 2026-09-19,Old Dominion,17,East Carolina,20,False,401862710
@@ -641,7 +641,7 @@ Date,Home Team,Home Score,Away Team,Away Score,Neutral Site,ESPN Event ID
 2026-10-03,Coastal Carolina,24,Georgia Southern,31,False,401869942
 2026-10-03,South Alabama,52,UL Monroe,35,False,401871089
 2026-10-03,South Florida,13,Temple,17,False,401862792
-2026-10-03,Louisiana Tech [2348],31,Army,29,False,401869842
+2026-10-03,Louisiana Tech,31,Army,29,False,401869842
 2026-10-04,Louisiana,23,Arkansas State,20,False,401869932
 2026-10-04,Washington State,6,Fresno State,26,False,401860921
 2026-10-04,Arizona State,19,Baylor,55,False,401856817
@@ -757,7 +757,7 @@ Date,Home Team,Home Score,Away Team,Away Score,Neutral Site,ESPN Event ID
 2026-10-10,Marshall,21,Coastal Carolina,27,False,401869943
 2026-10-10,Virginia,28,Syracuse,25,False,401858258
 2026-10-10,Northern Illinois,7,Air Force,28,False,401864516
-2026-10-10,Louisiana Tech [2348],32,Louisiana,31,False,401869965
+2026-10-10,Louisiana Tech,32,Louisiana,31,False,401869965
 2026-10-11,Purdue,41,Minnesota,13,False,401858486
 2026-10-11,Georgia Southern,24,James Madison,27,False,401869949
 2026-10-11,Arizona State,30,Hawai'i,12,False,401856808
@@ -867,7 +867,7 @@ Date,Home Team,Home Score,Away Team,Away Score,Neutral Site,ESPN Event ID
 2026-10-17,Stanford,34,Elon,7,False,401858262
 2026-10-17,Syracuse,26,Louisville,34,False,401858265
 2026-10-18,UTSA,38,Navy,34,False,401862804
-2026-10-18,UL Monroe,0,Louisiana Tech [2348],24,False,401871091
+2026-10-18,UL Monroe,0,Louisiana Tech,24,False,401871091
 2026-10-18,UTEP,11,San José State,24,False,401864523
 2026-10-18,Sacramento State,7,Ohio,48,False,401866445
 2026-10-18,San Diego State,26,Fresno State,23,False,401860904
@@ -976,7 +976,7 @@ Date,Home Team,Home Score,Away Team,Away Score,Neutral Site,ESPN Event ID
 2026-10-24,Troy,14,UL Monroe,21,False,401871094
 2026-10-24,Nevada,28,San José State,13,False,401864528
 2026-10-24,Southern Miss,35,Louisiana,31,False,401869967
-2026-10-24,Louisiana Tech [2348],26,Old Dominion,0,False,401871093
+2026-10-24,Louisiana Tech,26,Old Dominion,0,False,401871093
 2026-10-24,Colorado State,56,San Diego State,49,False,401860905
 2026-10-24,Oklahoma State,57,Colorado,24,False,401856836
 2026-10-24,Clemson,16,Virginia Tech,20,False,401858276
@@ -1078,7 +1078,7 @@ Date,Home Team,Home Score,Away Team,Away Score,Neutral Site,ESPN Event ID
 2026-10-31,Georgia State,20,Coastal Carolina,31,False,401869944
 2026-10-31,Air Force,35,UConn,26,False,401861966
 2026-10-31,East Carolina,17,Temple,9,False,401862815
-2026-10-31,South Alabama,20,Louisiana Tech [2348],35,False,401871097
+2026-10-31,South Alabama,20,Louisiana Tech,35,False,401871097
 2026-10-31,Louisville,52,Stanford,24,False,401858283
 2026-10-31,TCU,22,Kansas,16,False,401856845
 2026-10-31,Utah State,31,Colorado State,14,False,401860910
@@ -1204,7 +1204,7 @@ Date,Home Team,Home Score,Away Team,Away Score,Neutral Site,ESPN Event ID
 2026-11-07,North Texas,52,Rice,23,False,401862821
 2026-11-07,San José State,30,Northern Illinois,19,False,401864534
 2026-11-07,Florida International,23,Missouri State,20,False,401871074
-2026-11-07,Troy,17,Louisiana Tech [2348],41,False,401871098
+2026-11-07,Troy,17,Louisiana Tech,41,False,401871098
 2026-11-07,Mississippi State,23,Vanderbilt,25,False,401856742
 2026-11-07,Wisconsin,31,Rutgers,10,False,401858517
 2026-11-07,Louisiana,28,South Alabama,26,False,401869968
@@ -1329,7 +1329,7 @@ Date,Home Team,Home Score,Away Team,Away Score,Neutral Site,ESPN Event ID
 2026-11-14,Texas State,37,Fresno State,35,False,401860916
 2026-11-14,Mississippi State,9,Auburn,41,False,401856886
 2026-11-14,Rice,17,Tulane,20,False,401862828
-2026-11-14,Louisiana Tech [2348],63,Southern Miss,31,False,401871099
+2026-11-14,Louisiana Tech,63,Southern Miss,31,False,401871099
 2026-11-14,UCF,13,Arizona State,26,False,401856857
 2026-11-14,Michigan State,14,Washington,21,False,401858521
 2026-11-14,Marshall,16,App State,20,False,401869928
@@ -1472,7 +1472,7 @@ Date,Home Team,Home Score,Away Team,Away Score,Neutral Site,ESPN Event ID
 2026-11-21,Southern Miss,35,South Alabama,40,False,401871101
 2026-11-21,Texas State,42,Washington State,14,False,401860920
 2026-11-22,San José State,22,UNLV,24,False,401864544
-2026-11-22,Louisiana Tech [2348],48,Arkansas State,3,False,401869938
+2026-11-22,Louisiana Tech,48,Arkansas State,3,False,401869938
 2026-11-22,California,28,Stanford,44,False,401858308
 2026-11-22,Fresno State,49,Colorado State,42,False,401860918
 2026-11-22,UAB,17,UTSA,19,False,401862836
@@ -1539,21 +1539,6 @@ Date,Home Team,Home Score,Away Team,Away Score,Neutral Site,ESPN Event ID
 2026-11-21,Idaho State,19,Idaho,5,False,401868100
 2026-11-22,McNeese,17,Lamar,19,False,401869141
 2026-11-22,San Diego,59,Stetson,21,False,401868287
-2026-11-28,Western Kentucky,31,Kennesaw State,35,False,401870804
-2026-11-28,Syracuse,17,Notre Dame,52,False,401858314
-2026-11-28,Miami,45,Boston College,11,False,401858311
-2026-11-28,Kentucky,24,Louisville,21,False,401856761
-2026-11-28,Ohio State,45,Michigan,0,False,401858540
-2026-11-28,North Carolina,35,NC State,6,False,401858313
-2026-11-28,Wyoming,10,UConn,17,False,401861969
-2026-11-28,Charlotte,26,Navy,28,False,401862842
-2026-11-28,Ball State,10,Central Michigan,17,False,401866474
-2026-11-28,Georgia Southern,41,Louisiana Tech [2348],3,False,401869954
-2026-11-28,Northwestern,31,Illinois,17,False,401858537
-2026-11-28,Arkansas,10,LSU,25,False,401856758
-2026-11-28,East Carolina,16,Florida Atlantic,42,False,401862837
-2026-11-28,UL Monroe,17,Marshall,27,False,401871102
-2026-11-28,Old Dominion,10,Southern Miss,27,False,401871103
 2026-11-25,Eastern Michigan,17,Kent State,12,False,401866470
 2026-11-25,Western Michigan,24,Miami (OH),28,False,401866471
 2026-11-27,Texas Tech,48,TCU,27,False,401856879
@@ -1570,4 +1555,66 @@ Date,Home Team,Home Score,Away Team,Away Score,Neutral Site,ESPN Event ID
 2026-11-27,San José State,31,North Dakota State,38,False,401864549
 2026-11-27,New Mexico,42,Air Force,19,False,401864546
 2026-11-28,Wisconsin,28,Minnesota,5,False,401858544
+2026-11-28,Georgia,63,Georgia Tech,0,False,401856760
+2026-11-28,Syracuse,17,Notre Dame,52,False,401858314
+2026-11-29,Vanderbilt,12,Tennessee,26,False,401856765
+2026-11-29,Alabama,23,Auburn,30,False,401856757
+2026-11-28,Miami,45,Boston College,11,False,401858311
+2026-11-28,Wake Forest,31,Duke,7,False,401858312
+2026-11-28,UCLA,10,USC,45,False,401858543
+2026-11-28,BYU,42,Cincinnati,10,False,401856876
+2026-11-29,Oregon,27,Washington,33,False,401858541
+2026-11-29,Indiana,41,Purdue,14,False,401858538
+2026-11-29,Arizona,42,Arizona State,21,False,401856873
+2026-11-28,Missouri,31,Oklahoma,34,False,401856763
+2026-11-29,Houston,30,Baylor,27,False,401856874
+2026-11-28,Kentucky,24,Louisville,21,False,401856761
+2026-11-28,Ohio State,45,Michigan,0,False,401858540
+2026-11-28,North Carolina,35,NC State,6,False,401858313
+2026-11-28,Wyoming,10,UConn,17,False,401861969
+2026-11-28,Charlotte,26,Navy,28,False,401862842
+2026-11-28,Ball State,10,Central Michigan,17,False,401866474
+2026-11-28,Georgia Southern,41,Louisiana Tech,3,False,401869954
+2026-11-28,Northwestern,31,Illinois,17,False,401858537
+2026-11-28,Arkansas,10,LSU,25,False,401856758
+2026-11-28,East Carolina,16,Florida Atlantic,42,False,401862837
+2026-11-28,Western Kentucky,31,Kennesaw State,35,False,401870804
+2026-11-28,UL Monroe,17,Marshall,27,False,401871102
+2026-11-28,Old Dominion,10,Southern Miss,27,False,401871103
+2026-11-28,Colorado,47,UCF,28,False,401856875
+2026-11-28,Iowa State,38,Kansas State,20,False,401856878
+2026-11-28,Rice,17,Army,35,False,401862841
+2026-11-28,James Madison,66,Coastal Carolina,10,False,401869947
+2026-11-28,Georgia State,38,Louisiana,40,False,401869959
+2026-11-28,Missouri State,29,Liberty,52,False,401871063
+2026-11-28,Florida International,28,Sam Houston,16,False,401871082
+2026-11-28,Middle Tennessee,49,New Mexico State,35,False,401871083
+2026-11-28,Virginia Tech,13,Virginia,37,False,401858317
+2026-11-28,Arkansas State,21,Troy,7,False,401869939
+2026-11-28,Clemson,21,South Carolina,17,False,401856764
+2026-11-28,Stanford,35,SMU,34,False,401858316
+2026-11-28,Maryland,26,Penn State,27,False,401858539
+2026-11-28,South Florida,34,Tulane,24,False,401862839
+2026-11-28,Northern Illinois,31,UTEP,24,False,401864550
+2026-11-28,Bowling Green,13,Massachusetts,16,False,401866475
+2026-11-28,Delaware,14,Jacksonville State,28,False,401871062
+2026-11-28,North Texas,23,UAB,8,False,401862843
+2026-11-28,Rutgers,21,Michigan State,25,False,401858542
+2026-11-28,Colorado State,28,Boise State,49,False,401860926
+2026-11-28,Oklahoma State,49,Kansas,47,False,401856877
+2026-11-28,Washington State,20,San Diego State,14,False,401860929
+2026-11-29,California,41,Pittsburgh,17,False,401858315
+2026-11-29,UNLV,34,Nevada,14,False,401864548
+2026-11-29,Utah State,37,Texas State,31,False,401860928
+2026-11-29,Fresno State,10,Oregon State,38,False,401860927
+2026-11-29,Hawai'i,16,Sacramento State,13,False,401864547
 2026-11-26,Alabama State,45,Tuskegee,0,False,401868354
+2026-11-28,Monmouth,34,Harvard,41,False,401934095
+2026-11-28,Lehigh,17,UAlbany,14,False,401934097
+2026-11-28,North Dakota,41,Idaho State,38,False,401934096
+2026-11-28,Southern,31,Grambling,29,True,401868957
+2026-11-28,Tennessee Tech,31,Dayton,13,False,401934100
+2026-11-28,Weber State,48,Western Illinois,10,False,401934099
+2026-11-28,Austin Peay,37,Illinois State,30,False,401934098
+2026-11-28,Northern Arizona,49,Long Island University,16,False,401934101
+2026-11-29,Montana,48,Incarnate Word,32,False,401934102

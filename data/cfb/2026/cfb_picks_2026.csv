@@ -1,21 +1,22 @@
 Date,Game,Market Spread,Model Spread,Spread Lean,Spread Conf.,Market O/U,Model O/U,Total Lean,Total Conf.,Spread Gap,Total Gap,Provider
-2026-12-06,Indiana vs UCLA,UCLA +13.5,Indiana -4,UCLA +13.5,High,39.5,42.5,Over 39.5,Low,9.5,2.9,DraftKings
-2026-12-05,Wake Forest vs Miami,Miami -3,Wake Forest -4.5,Wake Forest +3,High,58.5,62.0,Over 58.5,Medium,7.5,3.5,DraftKings
-2026-12-06,North Texas @ UTSA,UTSA -7.5,UTSA -1,North Texas +7.5,High,53.5,63.5,Over 53.5,High,6.6,9.9,DraftKings
-2026-12-05,San Diego State @ Boise State,Boise State -16.5,Boise State -13,San Diego State +16.5,Medium,57.5,60.0,Over 57.5,Low,3.5,2.7,DraftKings
-2026-12-04,Jacksonville State @ Liberty,Liberty -13.5,Liberty -10.5,Jacksonville State +13.5,Low,52.5,48.0,Under 52.5,Medium,3.0,4.3,DraftKings
-2026-12-05,Louisiana Tech @ Georgia Southern,Georgia Southern -3.5,Georgia Southern -6,Georgia Southern -3.5,Low,50.5,52.0,Over 50.5,Pass,2.7,1.5,DraftKings
-2026-12-05,Toledo vs Buffalo,Buffalo +7,Toledo -4.5,Buffalo +7,Low,49.5,49.5,Under 49.5,Pass,2.6,0.2,DraftKings
-2026-12-05,Texas vs Georgia,Georgia -9.5,Georgia -7,Texas +9.5,Low,44.5,46.5,Over 44.5,Low,2.5,2.1,DraftKings
-2026-12-05,North Dakota State @ New Mexico,New Mexico -7,New Mexico -8,New Mexico -7,Pass,41.5,44.5,Over 41.5,Low,0.9,2.8,DraftKings
-2026-12-05,Texas Tech vs Utah,Utah -2.5,Utah -3,Utah -2.5,Pass,60.5,64.0,Over 60.5,Medium,0.4,3.4,DraftKings
+2026-12-06,UCLA vs Indiana,Indiana -14,Indiana -4,UCLA +14,High,38.5,42.5,Over 38.5,Medium,10.0,3.9,DraftKings
+2026-12-05,Montana @ Tarleton State,Tarleton State -7,Montana -2.5,Montana +7,High,67.5,70.5,Over 67.5,Medium,9.5,3.1,DraftKings
+2026-12-05,Weber State @ South Dakota State,South Dakota State -20.5,South Dakota State -12.5,Weber State +20.5,High,59.5,59.0,Under 59.5,Pass,7.8,0.7,DraftKings
+2026-12-05,Wake Forest vs Miami,Miami -3,Wake Forest -4.5,Wake Forest +3,High,57.5,62.0,Over 57.5,Medium,7.5,4.5,DraftKings
+2026-12-05,San Diego State @ Boise State,Boise State -17.5,Boise State -13,San Diego State +17.5,Medium,57.5,60.0,Over 57.5,Low,4.5,2.7,DraftKings
+2026-12-05,Austin Peay @ Lamar,Lamar +1.5,Lamar -3,Lamar +1.5,Medium,55.5,61.0,Over 55.5,High,4.3,5.7,DraftKings
+2026-12-06,North Texas @ UTSA,UTSA -4.5,UTSA -1,North Texas +4.5,Medium,56.5,63.5,Over 56.5,High,3.6,6.9,DraftKings
+2026-12-05,Louisiana Tech @ Georgia Southern,Georgia Southern -3,Georgia Southern -6,Georgia Southern -3,Medium,51.5,52.0,Over 51.5,Pass,3.2,0.5,DraftKings
+2026-12-05,Tennessee Tech @ Youngstown State,Youngstown State -11.5,Youngstown State -14.5,Youngstown State -11.5,Medium,62.5,64.5,Over 62.5,Low,3.2,2.1,DraftKings
+2026-12-05,Toledo vs Buffalo,Buffalo +7.5,Toledo -4.5,Buffalo +7.5,Medium,49.5,49.5,Under 49.5,Pass,3.1,0.2,DraftKings
+2026-12-05,Lehigh @ Stephen F. Austin,Stephen F. Austin -15.5,Stephen F. Austin -18.5,Stephen F. Austin -15.5,Medium,50.5,56.0,Over 50.5,High,3.1,5.6,DraftKings
+2026-12-05,Harvard @ Montana State,Montana State -18.5,Montana State -20.5,Montana State -18.5,Low,56.5,52.5,Under 56.5,Medium,2.2,3.8,DraftKings
+2026-12-05,Alabama A&M @ Prairie View A&M,Prairie View A&M -1.5,Prairie View A&M -3.5,Prairie View A&M -1.5,Low,48.5,53.0,Over 48.5,Medium,2.1,4.6,DraftKings
+2026-12-04,Jacksonville State @ Liberty,Liberty -12.5,Liberty -10.5,Jacksonville State +12.5,Low,50.5,48.0,Under 50.5,Low,2.0,2.3,DraftKings
+2026-12-05,North Dakota State @ New Mexico,New Mexico -9.5,New Mexico -8,North Dakota State +9.5,Low,39.5,44.5,Over 39.5,Medium,1.6,4.8,DraftKings
+2026-12-05,North Dakota @ Mercer,Mercer +7,North Dakota -8,North Dakota -7,Pass,57.5,55.0,Under 57.5,Low,1.1,2.5,DraftKings
+2026-12-05,Texas vs Georgia,Georgia -7.5,Georgia -7,Texas +7.5,Pass,43.5,46.5,Over 43.5,Medium,0.5,3.1,DraftKings
+2026-12-05,Texas Tech vs Utah,Utah -2.5,Utah -3,Utah -2.5,Pass,61.5,64.0,Over 61.5,Low,0.4,2.4,DraftKings
 2026-12-12,Navy vs Army,Army -1.5,Army -2,Army -1.5,Pass,40.5,56.5,Over 40.5,High,0.4,16.0,DraftKings
-2026-12-05,North Dakota @ Mercer,,North Dakota -8,,,,55.0,,,,,
-2026-12-05,Tennessee Tech @ Youngstown State,,Youngstown State -14.5,,,,64.5,,,,,
-2026-12-05,Alabama A&M @ Prairie View A&M,,Prairie View A&M -3.5,,,,53.0,,,,,
-2026-12-05,Austin Peay @ Lamar,,Lamar -3,,,,61.0,,,,,
-2026-12-05,Lehigh @ Stephen F. Austin,,Stephen F. Austin -18.5,,,,56.0,,,,,
-2026-12-05,Harvard @ Montana State,,Montana State -20.5,,,,52.5,,,,,
-2026-12-05,Weber State @ South Dakota State,,South Dakota State -12.5,,,,59.0,,,,,
-2026-12-05,Montana @ Tarleton State,,Montana -2.5,,,,70.5,,,,,
-2026-12-06,Northern Arizona @ South Dakota,,South Dakota -7,,,,56.5,,,,,
+2026-12-06,Northern Arizona @ South Dakota,South Dakota -7.5,South Dakota -7,Northern Arizona +7.5,Pass,59.5,56.5,Under 59.5,Low,0.3,2.8,DraftKings
+2026-12-22,Delaware vs Miami (OH),,Delaware -1,,,,56.0,,,,,

@@ -159,23 +159,23 @@ event_id,date,home,away,neutral,logged_at,provider,market_home_line,market_total
 401864547,2026-11-29,Hawai'i,Sacramento State,False,2026-11-28 21:54,DraftKings,-13.5,39.5,-18.4,39.9,home,4.9,Medium,Over 39.5,0.4,Pass,16,13,loss,loss
 401864548,2026-11-29,UNLV,Nevada,False,2026-11-28 21:54,DraftKings,-4.5,44.5,-3.4,42.7,away,1.1,Pass,Under 44.5,1.8,Low,34,14,loss,loss
 401934102,2026-11-29,Montana,Incarnate Word,False,2026-11-28 21:54,DraftKings,-7.5,65.5,-1.7,69.3,away,5.8,High,Over 65.5,3.8,Medium,48,32,loss,win
-401869535,2026-12-04,Liberty,Jacksonville State,False,2026-12-04 08:41,DraftKings,-12.5,50.5,-10.5,48.2,away,2.0,Low,Under 50.5,2.3,Low,,,,
-401858318,2026-12-05,Miami,Wake Forest,True,2026-12-04 08:41,DraftKings,-3.0,57.5,4.5,62.0,away,7.5,High,Over 57.5,4.5,Medium,,,,
-401869533,2026-12-05,Utah,Texas Tech,True,2026-12-04 08:41,DraftKings,-2.5,61.5,-2.9,63.9,home,0.4,Pass,Over 61.5,2.4,Low,,,,
-401869536,2026-12-05,Buffalo,Toledo,True,2026-12-04 08:41,DraftKings,7.5,49.5,4.4,49.3,home,3.1,Medium,Under 49.5,0.2,Pass,,,,
-401869542,2026-12-05,Boise State,San Diego State,False,2026-12-04 08:41,DraftKings,-17.5,57.5,-13.0,60.2,away,4.5,Medium,Over 57.5,2.7,Low,,,,
+401869535,2026-12-04,Liberty,Jacksonville State,False,2026-12-04 08:41,DraftKings,-12.5,50.5,-10.5,48.2,away,2.0,Low,Under 50.5,2.3,Low,17,20,win,win
+401858318,2026-12-05,Miami,Wake Forest,True,2026-12-04 08:41,DraftKings,-3.0,57.5,4.5,62.0,away,7.5,High,Over 57.5,4.5,Medium,31,34,win,win
+401869533,2026-12-05,Utah,Texas Tech,True,2026-12-04 08:41,DraftKings,-2.5,61.5,-2.9,63.9,home,0.4,Pass,Over 61.5,2.4,Low,34,33,loss,win
+401869536,2026-12-05,Buffalo,Toledo,True,2026-12-04 08:41,DraftKings,7.5,49.5,4.4,49.3,home,3.1,Medium,Under 49.5,0.2,Pass,16,17,win,win
+401869542,2026-12-05,Boise State,San Diego State,False,2026-12-04 08:41,DraftKings,-17.5,57.5,-13.0,60.2,away,4.5,Medium,Over 57.5,2.7,Low,28,17,win,loss
 401869545,2026-12-05,Georgia,Texas,True,2026-12-04 08:41,DraftKings,-7.5,43.5,-7.0,46.6,away,0.5,Pass,Over 43.5,3.1,Medium,,,,
-401869546,2026-12-05,Georgia Southern,Louisiana Tech,False,2026-12-04 08:41,DraftKings,-3.0,51.5,-6.2,52.0,home,3.2,Medium,Over 51.5,0.5,Pass,,,,
+401869546,2026-12-05,Georgia Southern,Louisiana Tech,False,2026-12-04 08:41,DraftKings,-3.0,51.5,-6.2,52.0,home,3.2,Medium,Over 51.5,0.5,Pass,41,17,win,win
 401872642,2026-12-05,Prairie View A&M,Alabama A&M,False,2026-12-04 08:41,DraftKings,-1.5,48.5,-3.6,53.1,home,2.1,Low,Over 48.5,4.6,Medium,,,,
-401874049,2026-12-05,New Mexico,North Dakota State,False,2026-12-04 08:41,DraftKings,-9.5,39.5,-7.9,44.3,away,1.6,Low,Over 39.5,4.8,Medium,,,,
-401934104,2026-12-05,Mercer,North Dakota,False,2026-12-04 08:41,DraftKings,7.0,57.5,8.1,55.0,away,1.1,Pass,Under 57.5,2.5,Low,,,,
+401874049,2026-12-05,New Mexico,North Dakota State,False,2026-12-04 08:41,DraftKings,-9.5,39.5,-7.9,44.3,away,1.6,Low,Over 39.5,4.8,Medium,30,27,win,win
+401934104,2026-12-05,Mercer,North Dakota,False,2026-12-04 08:41,DraftKings,7.0,57.5,8.1,55.0,away,1.1,Pass,Under 57.5,2.5,Low,55,14,loss,loss
 401934105,2026-12-05,Montana State,Harvard,False,2026-12-04 08:41,DraftKings,-18.5,56.5,-20.7,52.7,home,2.2,Low,Under 56.5,3.8,Medium,,,,
 401934106,2026-12-05,Tarleton State,Montana,False,2026-12-04 08:41,DraftKings,-7.0,67.5,2.5,70.6,away,9.5,High,Over 67.5,3.1,Medium,,,,
 401934107,2026-12-05,South Dakota State,Weber State,False,2026-12-04 08:41,DraftKings,-20.5,59.5,-12.7,58.8,away,7.8,High,Under 59.5,0.7,Pass,,,,
 401934108,2026-12-05,Lamar,Austin Peay,False,2026-12-04 08:41,DraftKings,1.5,55.5,-2.8,61.2,home,4.3,Medium,Over 55.5,5.7,High,,,,
 401934109,2026-12-05,Stephen F. Austin,Lehigh,False,2026-12-04 08:41,DraftKings,-15.5,50.5,-18.6,56.1,home,3.1,Medium,Over 50.5,5.6,High,,,,
-401934110,2026-12-05,Youngstown State,Tennessee Tech,False,2026-12-04 08:41,DraftKings,-11.5,62.5,-14.7,64.6,home,3.2,Medium,Over 62.5,2.1,Low,,,,
-401869532,2026-12-06,UTSA,North Texas,False,2026-12-04 08:41,DraftKings,-4.5,56.5,-0.9,63.4,away,3.6,Medium,Over 56.5,6.9,High,,,,
-401869534,2026-12-06,Indiana,UCLA,True,2026-12-04 08:41,DraftKings,-14.0,38.5,-4.0,42.4,away,10.0,High,Over 38.5,3.9,Medium,,,,
-401934103,2026-12-06,South Dakota,Northern Arizona,False,2026-12-04 08:41,DraftKings,-7.5,59.5,-7.2,56.7,away,0.3,Pass,Under 59.5,2.8,Low,,,,
-401862844,2026-12-12,Army,Navy,True,2026-12-04 08:41,DraftKings,-1.5,40.5,-1.9,56.5,home,0.4,Pass,Over 40.5,16.0,High,,,,
+401934110,2026-12-05,Youngstown State,Tennessee Tech,False,2026-12-04 08:41,DraftKings,-11.5,62.5,-14.7,64.6,home,3.2,Medium,Over 62.5,2.1,Low,38,35,loss,win
+401869532,2026-12-06,UTSA,North Texas,False,2026-12-05 22:02,DraftKings,-4.5,58.5,-1.0,63.3,away,3.5,Medium,Over 58.5,4.8,Medium,,,,
+401869534,2026-12-06,Indiana,UCLA,True,2026-12-05 22:02,DraftKings,-14.0,40.5,-3.9,42.6,away,10.1,High,Over 40.5,2.1,Low,,,,
+401934103,2026-12-06,South Dakota,Northern Arizona,False,2026-12-05 22:02,DraftKings,-7.5,58.5,-5.1,56.9,away,2.4,Low,Under 58.5,1.6,Low,,,,
+401862844,2026-12-12,Army,Navy,True,2026-12-05 22:02,DraftKings,-1.5,38.5,-1.8,56.5,home,0.3,Pass,Over 38.5,18.0,High,,,,

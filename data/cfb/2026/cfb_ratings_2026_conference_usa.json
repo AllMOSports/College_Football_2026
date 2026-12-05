@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 04, 2026 at 08:41 AM",
+  "last_updated": "December 05, 2026 at 10:02 PM",
   "season": 2026,
   "weeks": [
     1,
@@ -18,8 +18,8 @@
     14,
     15
   ],
-  "league_average": 26.42,
-  "home_field": 2.59,
+  "league_average": 26.43,
+  "home_field": 2.64,
   "fit_converged": true,
   "conference": "Conference USA",
   "teams": [
@@ -29,14 +29,14 @@
       "team_id": "2335",
       "abbreviation": "LIB",
       "conference": "Conference USA",
-      "record": "11-1",
-      "games": 12,
-      "ovr_rating": 20.41,
-      "off_rating": 9.84,
+      "record": "11-2",
+      "games": 13,
+      "ovr_rating": 19.12,
+      "off_rating": 8.71,
       "off_rank": 1,
-      "def_rating": 10.57,
+      "def_rating": 10.41,
       "def_rank": 1,
-      "sos": 4.35,
+      "sos": 5.05,
       "sos_rank": 10
     },
     {
@@ -45,15 +45,15 @@
       "team_id": "55",
       "abbreviation": "JXST",
       "conference": "Conference USA",
-      "record": "9-3",
-      "games": 12,
-      "ovr_rating": 12.46,
-      "off_rating": 4.25,
+      "record": "10-3",
+      "games": 13,
+      "ovr_rating": 13.53,
+      "off_rating": 4.3,
       "off_rank": 5,
-      "def_rating": 8.21,
+      "def_rating": 9.23,
       "def_rank": 2,
-      "sos": 6.13,
-      "sos_rank": 9
+      "sos": 7.3,
+      "sos_rank": 7
     },
     {
       "ovr_rank": 3,
@@ -63,13 +63,13 @@
       "conference": "Conference USA",
       "record": "6-6",
       "games": 12,
-      "ovr_rating": 9.31,
-      "off_rating": 5.27,
+      "ovr_rating": 9.27,
+      "off_rating": 5.24,
       "off_rank": 4,
-      "def_rating": 4.04,
+      "def_rating": 4.03,
       "def_rank": 4,
-      "sos": 8.41,
-      "sos_rank": 5
+      "sos": 8.48,
+      "sos_rank": 4
     },
     {
       "ovr_rank": 4,
@@ -79,12 +79,12 @@
       "conference": "Conference USA",
       "record": "6-6",
       "games": 12,
-      "ovr_rating": 9.11,
-      "off_rating": 6.79,
+      "ovr_rating": 9.13,
+      "off_rating": 6.78,
       "off_rank": 3,
-      "def_rating": 2.32,
+      "def_rating": 2.34,
       "def_rank": 6,
-      "sos": 8.15,
+      "sos": 8.18,
       "sos_rank": 6
     },
     {
@@ -95,13 +95,13 @@
       "conference": "Conference USA",
       "record": "7-5",
       "games": 12,
-      "ovr_rating": 7.25,
-      "off_rating": 7.37,
+      "ovr_rating": 7.11,
+      "off_rating": 7.28,
       "off_rank": 2,
-      "def_rating": -0.13,
+      "def_rating": -0.17,
       "def_rank": 10,
-      "sos": 8.58,
-      "sos_rank": 4
+      "sos": 8.33,
+      "sos_rank": 5
     },
     {
       "ovr_rank": 6,
@@ -111,13 +111,13 @@
       "conference": "Conference USA",
       "record": "5-7",
       "games": 12,
-      "ovr_rating": 5.59,
-      "off_rating": -0.65,
+      "ovr_rating": 5.57,
+      "off_rating": -0.53,
       "off_rank": 9,
-      "def_rating": 6.24,
+      "def_rating": 6.11,
       "def_rank": 3,
-      "sos": 6.5,
-      "sos_rank": 8
+      "sos": 6.46,
+      "sos_rank": 9
     },
     {
       "ovr_rank": 7,
@@ -127,12 +127,12 @@
       "conference": "Conference USA",
       "record": "4-8",
       "games": 12,
-      "ovr_rating": 4.37,
-      "off_rating": 3.4,
+      "ovr_rating": 4.4,
+      "off_rating": 3.45,
       "off_rank": 7,
-      "def_rating": 0.97,
+      "def_rating": 0.94,
       "def_rank": 7,
-      "sos": 9.3,
+      "sos": 9.33,
       "sos_rank": 2
     },
     {
@@ -143,12 +143,12 @@
       "conference": "Conference USA",
       "record": "4-8",
       "games": 12,
-      "ovr_rating": 4.0,
+      "ovr_rating": 3.97,
       "off_rating": 3.88,
       "off_rank": 6,
-      "def_rating": 0.12,
+      "def_rating": 0.09,
       "def_rank": 9,
-      "sos": 11.31,
+      "sos": 11.22,
       "sos_rank": 1
     },
     {
@@ -159,13 +159,13 @@
       "conference": "Conference USA",
       "record": "3-9",
       "games": 12,
-      "ovr_rating": 1.85,
-      "off_rating": 1.16,
+      "ovr_rating": 1.9,
+      "off_rating": 1.2,
       "off_rank": 8,
-      "def_rating": 0.68,
+      "def_rating": 0.7,
       "def_rank": 8,
-      "sos": 7.23,
-      "sos_rank": 7
+      "sos": 7.14,
+      "sos_rank": 8
     },
     {
       "ovr_rank": 10,
@@ -175,12 +175,12 @@
       "conference": "Conference USA",
       "record": "1-11",
       "games": 12,
-      "ovr_rating": -0.99,
-      "off_rating": -3.59,
+      "ovr_rating": -0.83,
+      "off_rating": -3.46,
       "off_rank": 10,
-      "def_rating": 2.59,
+      "def_rating": 2.62,
       "def_rank": 5,
-      "sos": 8.62,
+      "sos": 8.61,
       "sos_rank": 3
     }
   ]

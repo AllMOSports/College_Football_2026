@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 05, 2026 at 10:02 PM",
+  "last_updated": "December 06, 2026 at 06:53 PM",
   "season": 2026,
   "weeks": [
     1,
@@ -18,8 +18,8 @@
     14,
     15
   ],
-  "league_average": 26.43,
-  "home_field": 2.64,
+  "league_average": 26.49,
+  "home_field": 2.72,
   "fit_converged": true,
   "conference": "FBS Independents",
   "teams": [
@@ -31,12 +31,12 @@
       "conference": "FBS Independents",
       "record": "11-1",
       "games": 12,
-      "ovr_rating": 43.27,
-      "off_rating": 21.23,
+      "ovr_rating": 43.14,
+      "off_rating": 21.15,
       "off_rank": 1,
-      "def_rating": 22.03,
+      "def_rating": 21.99,
       "def_rank": 1,
-      "sos": 23.72,
+      "sos": 23.65,
       "sos_rank": 1
     },
     {
@@ -47,12 +47,12 @@
       "conference": "FBS Independents",
       "record": "7-5",
       "games": 12,
-      "ovr_rating": 22.66,
-      "off_rating": 12.69,
+      "ovr_rating": 22.58,
+      "off_rating": 12.62,
       "off_rank": 2,
-      "def_rating": 9.97,
+      "def_rating": 9.96,
       "def_rank": 2,
-      "sos": 10.5,
+      "sos": 10.28,
       "sos_rank": 2
     }
   ]

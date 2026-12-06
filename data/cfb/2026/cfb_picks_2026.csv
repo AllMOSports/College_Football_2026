@@ -1,6 +1,8 @@
 Date,Game,Market Spread,Model Spread,Spread Lean,Spread Conf.,Market O/U,Model O/U,Total Lean,Total Conf.,Spread Gap,Total Gap,Provider
-2026-12-06,UCLA vs Indiana,Indiana -14,Indiana -4,UCLA +14,High,40.5,42.5,Over 40.5,Low,10.1,2.1,DraftKings
-2026-12-06,North Texas @ UTSA,UTSA -4.5,UTSA -1,North Texas +4.5,Medium,58.5,63.5,Over 58.5,Medium,3.5,4.8,DraftKings
-2026-12-06,Northern Arizona @ South Dakota,South Dakota -7.5,South Dakota -5,Northern Arizona +7.5,Low,58.5,57.0,Under 58.5,Low,2.4,1.6,DraftKings
-2026-12-12,Navy vs Army,Army -1.5,Army -2,Army -1.5,Pass,38.5,56.5,Over 38.5,High,0.3,18.0,DraftKings
+2026-12-12,Navy vs Army,Army -1.5,Army -2,Army -1.5,Pass,38.5,56.5,Over 38.5,High,0.3,17.9,DraftKings
+2026-12-12,Mercer @ Montana State,,Montana State -8,,,,55.0,,,,,
+2026-12-12,Youngstown State @ South Dakota State,,South Dakota State -10,,,,66.0,,,,,
+2026-12-12,Austin Peay @ Stephen F. Austin,,Stephen F. Austin -9,,,,60.5,,,,,
+2026-12-13,South Dakota @ Tarleton State,,Tarleton State -1,,,,59.0,,,,,
 2026-12-22,Delaware vs Miami (OH),,Delaware -1,,,,56.0,,,,,
+2026-12-12,Prairie View A&M vs South Carolina State,,South Carolina State -3.5,,,,57.5,,,,,

@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 11, 2026 at 07:19 AM",
+  "last_updated": "December 13, 2026 at 05:44 AM",
   "season": 2026,
   "weeks": [
     1,
@@ -18,8 +18,8 @@
     14,
     15
   ],
-  "league_average": 26.49,
-  "home_field": 2.72,
+  "league_average": 26.51,
+  "home_field": 2.76,
   "fit_converged": true,
   "conference": "American",
   "teams": [
@@ -31,12 +31,12 @@
       "conference": "American",
       "record": "7-5",
       "games": 12,
-      "ovr_rating": 20.27,
+      "ovr_rating": 20.24,
       "off_rating": 11.06,
       "off_rank": 4,
-      "def_rating": 9.21,
+      "def_rating": 9.18,
       "def_rank": 2,
-      "sos": 12.03,
+      "sos": 12.23,
       "sos_rank": 7
     },
     {
@@ -47,13 +47,13 @@
       "conference": "American",
       "record": "8-5",
       "games": 13,
-      "ovr_rating": 18.85,
-      "off_rating": 14.25,
+      "ovr_rating": 18.87,
+      "off_rating": 14.18,
       "off_rank": 2,
-      "def_rating": 4.6,
-      "def_rank": 8,
-      "sos": 13.36,
-      "sos_rank": 6
+      "def_rating": 4.69,
+      "def_rank": 9,
+      "sos": 13.53,
+      "sos_rank": 5
     },
     {
       "ovr_rank": 3,
@@ -63,12 +63,12 @@
       "conference": "American",
       "record": "8-4",
       "games": 12,
-      "ovr_rating": 17.58,
-      "off_rating": 14.19,
+      "ovr_rating": 17.6,
+      "off_rating": 14.11,
       "off_rank": 3,
-      "def_rating": 3.39,
+      "def_rating": 3.49,
       "def_rank": 10,
-      "sos": 9.51,
+      "sos": 9.63,
       "sos_rank": 13
     },
     {
@@ -79,12 +79,12 @@
       "conference": "American",
       "record": "11-2",
       "games": 13,
-      "ovr_rating": 17.16,
-      "off_rating": 10.05,
+      "ovr_rating": 17.18,
+      "off_rating": 10.06,
       "off_rank": 5,
-      "def_rating": 7.11,
+      "def_rating": 7.12,
       "def_rank": 6,
-      "sos": 14.73,
+      "sos": 14.88,
       "sos_rank": 2
     },
     {
@@ -95,13 +95,13 @@
       "conference": "American",
       "record": "8-4",
       "games": 12,
-      "ovr_rating": 17.13,
-      "off_rating": 14.68,
+      "ovr_rating": 17.17,
+      "off_rating": 14.58,
       "off_rank": 1,
-      "def_rating": 2.45,
+      "def_rating": 2.58,
       "def_rank": 13,
-      "sos": 10.64,
-      "sos_rank": 12
+      "sos": 10.83,
+      "sos_rank": 11
     },
     {
       "ovr_rank": 6,
@@ -109,14 +109,14 @@
       "team_id": "349",
       "abbreviation": "ARMY",
       "conference": "American",
-      "record": "6-5",
-      "games": 11,
-      "ovr_rating": 15.14,
-      "off_rating": 7.08,
+      "record": "7-5",
+      "games": 12,
+      "ovr_rating": 15.3,
+      "off_rating": 6.93,
       "off_rank": 7,
-      "def_rating": 8.06,
+      "def_rating": 8.38,
       "def_rank": 4,
-      "sos": 10.76,
+      "sos": 11.06,
       "sos_rank": 10
     },
     {
@@ -125,14 +125,14 @@
       "team_id": "2426",
       "abbreviation": "NAVY",
       "conference": "American",
-      "record": "5-6",
-      "games": 11,
-      "ovr_rating": 13.38,
-      "off_rating": 8.9,
+      "record": "5-7",
+      "games": 12,
+      "ovr_rating": 13.33,
+      "off_rating": 8.59,
       "off_rank": 6,
-      "def_rating": 4.48,
-      "def_rank": 9,
-      "sos": 13.94,
+      "def_rating": 4.74,
+      "def_rank": 8,
+      "sos": 14.09,
       "sos_rank": 4
     },
     {
@@ -143,12 +143,12 @@
       "conference": "American",
       "record": "7-5",
       "games": 12,
-      "ovr_rating": 12.44,
-      "off_rating": 5.16,
+      "ovr_rating": 12.52,
+      "off_rating": 5.21,
       "off_rank": 8,
-      "def_rating": 7.28,
+      "def_rating": 7.31,
       "def_rank": 5,
-      "sos": 7.19,
+      "sos": 7.23,
       "sos_rank": 14
     },
     {
@@ -159,12 +159,12 @@
       "conference": "American",
       "record": "6-6",
       "games": 12,
-      "ovr_rating": 11.75,
-      "off_rating": 1.61,
+      "ovr_rating": 11.82,
+      "off_rating": 1.73,
       "off_rank": 13,
-      "def_rating": 10.15,
+      "def_rating": 10.08,
       "def_rank": 1,
-      "sos": 11.52,
+      "sos": 11.49,
       "sos_rank": 8
     },
     {
@@ -175,13 +175,13 @@
       "conference": "American",
       "record": "7-5",
       "games": 12,
-      "ovr_rating": 10.0,
-      "off_rating": 1.08,
+      "ovr_rating": 10.14,
+      "off_rating": 1.25,
       "off_rank": 14,
-      "def_rating": 8.92,
+      "def_rating": 8.89,
       "def_rank": 3,
-      "sos": 10.71,
-      "sos_rank": 11
+      "sos": 10.75,
+      "sos_rank": 12
     },
     {
       "ovr_rank": 11,
@@ -191,12 +191,12 @@
       "conference": "American",
       "record": "6-6",
       "games": 12,
-      "ovr_rating": 9.31,
-      "off_rating": 3.44,
+      "ovr_rating": 9.49,
+      "off_rating": 3.57,
       "off_rank": 11,
-      "def_rating": 5.87,
+      "def_rating": 5.92,
       "def_rank": 7,
-      "sos": 15.04,
+      "sos": 15.15,
       "sos_rank": 1
     },
     {
@@ -207,12 +207,12 @@
       "conference": "American",
       "record": "3-9",
       "games": 12,
-      "ovr_rating": 7.65,
-      "off_rating": 4.83,
+      "ovr_rating": 7.87,
+      "off_rating": 4.94,
       "off_rank": 9,
-      "def_rating": 2.82,
+      "def_rating": 2.93,
       "def_rank": 11,
-      "sos": 11.01,
+      "sos": 11.11,
       "sos_rank": 9
     },
     {
@@ -223,12 +223,12 @@
       "conference": "American",
       "record": "2-10",
       "games": 12,
-      "ovr_rating": 6.23,
-      "off_rating": 3.63,
+      "ovr_rating": 6.49,
+      "off_rating": 3.76,
       "off_rank": 10,
-      "def_rating": 2.6,
+      "def_rating": 2.73,
       "def_rank": 12,
-      "sos": 14.23,
+      "sos": 14.39,
       "sos_rank": 3
     },
     {
@@ -239,13 +239,13 @@
       "conference": "American",
       "record": "1-11",
       "games": 12,
-      "ovr_rating": 2.75,
-      "off_rating": 1.95,
+      "ovr_rating": 3.0,
+      "off_rating": 2.05,
       "off_rank": 12,
-      "def_rating": 0.8,
+      "def_rating": 0.95,
       "def_rank": 14,
-      "sos": 13.4,
-      "sos_rank": 5
+      "sos": 13.31,
+      "sos_rank": 6
     }
   ]
 }

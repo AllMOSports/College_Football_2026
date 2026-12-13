@@ -1,18 +1,18 @@
 {
-  "last_updated": "December 11, 2026 at 07:19 AM",
+  "last_updated": "December 13, 2026 at 05:44 AM",
   "note": "Graded against the last line logged before kickoff. About 52.4% is needed to break even at -110.",
   "spread": {
     "High": {
-      "wins": 14,
-      "losses": 20,
+      "wins": 15,
+      "losses": 21,
       "pushes": 0,
-      "win_pct": 0.412
+      "win_pct": 0.417
     },
     "Medium": {
-      "wins": 19,
+      "wins": 22,
       "losses": 19,
       "pushes": 0,
-      "win_pct": 0.5
+      "win_pct": 0.537
     },
     "Low": {
       "wins": 30,
@@ -22,45 +22,45 @@
     },
     "Pass": {
       "wins": 27,
-      "losses": 26,
+      "losses": 27,
       "pushes": 1,
-      "win_pct": 0.509
+      "win_pct": 0.5
     },
     "All": {
-      "wins": 90,
-      "losses": 87,
+      "wins": 94,
+      "losses": 89,
       "pushes": 2,
-      "win_pct": 0.508
+      "win_pct": 0.514
     }
   },
   "total": {
     "High": {
-      "wins": 10,
+      "wins": 11,
       "losses": 12,
       "pushes": 0,
-      "win_pct": 0.455
+      "win_pct": 0.478
     },
     "Medium": {
       "wins": 25,
-      "losses": 15,
+      "losses": 16,
       "pushes": 0,
-      "win_pct": 0.625
+      "win_pct": 0.61
     },
     "Low": {
       "wins": 27,
-      "losses": 34,
+      "losses": 35,
       "pushes": 0,
-      "win_pct": 0.443
+      "win_pct": 0.435
     },
     "Pass": {
-      "wins": 25,
-      "losses": 31,
+      "wins": 27,
+      "losses": 32,
       "pushes": 0,
-      "win_pct": 0.446
+      "win_pct": 0.458
     },
     "All": {
-      "wins": 87,
-      "losses": 92,
+      "wins": 90,
+      "losses": 95,
       "pushes": 0,
       "win_pct": 0.486
     }

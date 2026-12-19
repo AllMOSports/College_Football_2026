@@ -1,40 +1,37 @@
 Date,Game,Market Spread,Model Spread,Spread Lean,Spread Conf.,Market O/U,Model O/U,Total Lean,Total Conf.,Spread Gap,Total Gap,Provider
-2026-12-29,Oklahoma State vs Clemson,Clemson -2.5,Oklahoma State -10,Oklahoma State +2.5,High,51.5,58.0,Over 51.5,High,12.4,6.7,DraftKings
-2026-12-23,UTSA vs Air Force,Air Force -9.5,UTSA -1,UTSA +9.5,High,53.5,54.0,Over 53.5,Pass,10.5,0.7,DraftKings
-2026-12-29,East Carolina vs South Carolina,South Carolina -14.5,South Carolina -23,South Carolina -14.5,High,45.5,46.0,Over 45.5,Pass,8.7,0.7,DraftKings
-2026-12-20,Texas Tech @ Miami,Miami -8.5,Miami -0.5,Texas Tech +8.5,High,62.5,66.5,Over 62.5,Medium,8.1,3.8,DraftKings
-2027-01-02,Memphis vs Louisiana Tech,Louisiana Tech +7.5,Memphis PK,Louisiana Tech +7.5,High,55.5,66.0,Over 55.5,High,7.3,10.4,DraftKings
-2026-12-26,Illinois vs North Carolina,North Carolina -6.5,Illinois PK,Illinois +6.5,High,47.5,49.0,Over 47.5,Low,6.6,1.5,DraftKings
-2026-12-31,USC vs Ole Miss,Ole Miss +1.5,Ole Miss -5,Ole Miss +1.5,High,60.5,56.5,Under 60.5,Medium,6.5,3.9,DraftKings
-2027-01-03,Iowa State vs LSU,LSU -6.5,LSU -13,LSU -6.5,High,51.5,55.0,Over 51.5,Medium,6.4,3.5,DraftKings
-2026-12-21,App State vs Middle Tennessee,Middle Tennessee +6.5,App State -0.5,Middle Tennessee +6.5,High,51.5,54.5,Over 51.5,Low,6.2,2.9,DraftKings
+2026-12-29,Oklahoma State vs Clemson,Clemson -2.5,Oklahoma State -10.5,Oklahoma State +2.5,High,51.5,58.5,Over 51.5,High,12.8,6.8,DraftKings
+2026-12-23,UTSA vs Air Force,Air Force -9.5,UTSA PK,UTSA +9.5,High,54.5,54.5,Under 54.5,Pass,9.6,0.2,DraftKings
+2026-12-29,East Carolina vs South Carolina,South Carolina -14.5,South Carolina -23.5,South Carolina -14.5,High,46.5,46.5,Under 46.5,Pass,9.1,0.2,DraftKings
+2027-01-02,Memphis vs Louisiana Tech,Louisiana Tech +7.5,Louisiana Tech -0.5,Louisiana Tech +7.5,High,55.5,66.0,Over 55.5,High,7.9,10.3,DraftKings
+2026-12-20,Texas Tech @ Miami,Miami -7.5,Texas Tech PK,Texas Tech +7.5,High,62.5,66.0,Over 62.5,Medium,7.6,3.7,DraftKings
+2026-12-21,App State vs Middle Tennessee,Middle Tennessee +7,App State -0.5,Middle Tennessee +7,High,51.5,54.5,Over 51.5,Low,6.7,2.9,DraftKings
+2026-12-23,Arizona State vs Washington,Washington -9.5,Washington -3,Arizona State +9.5,High,49.5,50.5,Over 49.5,Pass,6.4,0.9,DraftKings
+2026-12-31,USC vs Ole Miss,Ole Miss +1.5,Ole Miss -5,Ole Miss +1.5,High,61.5,56.5,Under 61.5,Medium,6.4,5.0,DraftKings
 2026-12-25,San Diego State vs UNLV,UNLV -2.5,San Diego State -3.5,San Diego State +2.5,High,51.5,50.5,Under 51.5,Pass,6.1,0.9,DraftKings
-2026-12-26,Virginia vs Northwestern,Northwestern -1.5,Northwestern -6.5,Northwestern -1.5,Medium,42.5,47.0,Over 42.5,Medium,4.9,4.4,DraftKings
-2026-12-19,Indiana @ BYU,BYU +1.5,BYU -3,BYU +1.5,Medium,43.5,44.5,Over 43.5,Pass,4.7,1.2,DraftKings
-2026-12-24,Liberty vs New Mexico,New Mexico +3,New Mexico -1.5,New Mexico +3,Medium,44.5,47.5,Over 44.5,Medium,4.5,3.2,DraftKings
-2026-12-24,Stanford vs Oregon State,Oregon State -2.5,Oregon State -7,Oregon State -2.5,Medium,65.5,66.5,Over 65.5,Pass,4.4,1.1,DraftKings
-2026-12-19,Iowa @ Tennessee,Tennessee -4.5,Tennessee -7.5,Tennessee -4.5,Medium,36.5,38.0,Over 36.5,Low,3.1,1.6,DraftKings
-2026-12-30,Louisville vs Auburn,Auburn -7,Auburn -4,Louisville +7,Low,49.5,55.5,Over 49.5,High,2.9,6.2,DraftKings
-2026-12-21,Western Michigan vs Texas State,Texas State -13.5,Texas State -16,Texas State -13.5,Low,56.5,61.5,Over 56.5,High,2.7,5.2,DraftKings
-2026-12-28,Duke vs Arizona,Arizona -4.5,Arizona -7,Arizona -4.5,Low,51.5,51.5,Under 51.5,Pass,2.7,0.0,DraftKings
-2026-12-26,James Madison vs Pittsburgh,Pittsburgh +3.5,James Madison -1,Pittsburgh +3.5,Low,51.5,56.0,Over 51.5,Medium,2.5,4.5,DraftKings
-2026-12-31,SMU vs UCLA,UCLA -4.5,UCLA -7,UCLA -4.5,Low,49.5,51.5,Over 49.5,Low,2.3,2.0,DraftKings
-2026-12-23,Arizona State vs Washington,Washington -6,Washington -4,Arizona State +6,Low,50.5,50.5,Under 50.5,Pass,2.0,0.0,DraftKings
-2026-12-23,Louisiana vs Jacksonville State,Jacksonville State +3,Louisiana -1,Jacksonville State +3,Low,50.5,50.5,Over 50.5,Pass,1.9,0.1,DraftKings
-2026-12-26,Marshall vs Central Michigan,Central Michigan +3.5,Marshall -1.5,Central Michigan +3.5,Low,48.5,45.5,Under 48.5,Low,1.8,2.9,DraftKings
-2026-12-22,Delaware vs Miami (OH),Miami (OH) +3,Delaware -1.5,Miami (OH) +3,Low,55.5,55.5,Over 55.5,Pass,1.7,0.2,DraftKings
-2026-12-22,Toledo vs Georgia Southern,Georgia Southern -10.5,Georgia Southern -12,Georgia Southern -10.5,Low,52.5,48.5,Under 52.5,Medium,1.7,4.0,DraftKings
-2026-12-19,Boise State @ Texas,Texas -18.5,Texas -20,Texas -18.5,Low,51.5,54.5,Over 51.5,Low,1.6,2.9,DraftKings
-2026-12-19,South Dakota @ South Dakota State,South Dakota State -11.5,South Dakota State -10,South Dakota +11.5,Low,55.5,56.5,Over 55.5,Pass,1.6,1.0,DraftKings
-2026-12-31,Florida vs Nebraska,Nebraska +2.5,Florida -4,Florida -2.5,Pass,46.5,45.5,Under 46.5,Pass,1.4,0.8,DraftKings
-2026-12-18,Cincinnati vs Alabama,Alabama -16.5,Alabama -18,Alabama -16.5,Pass,54.5,57.5,Over 54.5,Low,1.3,3.0,DraftKings
-2026-12-28,Army vs Virginia Tech,Virginia Tech -3.5,Virginia Tech -4.5,Virginia Tech -3.5,Pass,49.5,53.5,Over 49.5,Medium,1.1,4.0,DraftKings
-2026-12-30,Penn State vs Kentucky,Kentucky -2.5,Kentucky -3.5,Kentucky -2.5,Pass,46.5,49.0,Over 46.5,Low,1.0,2.3,DraftKings
-2026-12-24,Wyoming vs Tulane,Tulane +2.5,Wyoming -1.5,Tulane +2.5,Pass,45.5,43.0,Under 45.5,Low,0.9,2.4,DraftKings
-2026-12-18,UConn @ Florida Atlantic,Florida Atlantic +2.5,UConn -3.5,UConn -2.5,Pass,68.5,67.5,Under 68.5,Pass,0.8,1.1,DraftKings
-2027-01-01,Baylor vs Missouri,Missouri -3,Missouri -3.5,Missouri -3,Pass,41.5,49.0,Over 41.5,High,0.7,7.6,DraftKings
-2027-01-02,Ohio vs North Dakota State,North Dakota State -10.5,North Dakota State -10,Ohio +10.5,Pass,44.5,51.5,Over 44.5,High,0.3,6.8,DraftKings
-2027-01-02,Oklahoma vs Wisconsin,Wisconsin +3.5,Oklahoma -3.5,Oklahoma -3.5,Pass,37.5,38.5,Over 37.5,Pass,0.1,1.0,DraftKings
-2026-12-27,Minnesota vs UCF,UCF -3.5,UCF -3.5,Minnesota +3.5,Pass,41.5,51.5,Over 41.5,High,0.0,10.0,DraftKings
-2026-12-30,Houston vs Oregon,Oregon -3.5,Oregon -3.5,Houston +3.5,Pass,56.5,54.5,Under 56.5,Low,0.0,2.0,DraftKings
-2026-12-20,Stephen F. Austin @ Montana State,Montana State -7.5,Montana State -7.5,Montana State -7.5,Pass,59.5,59.5,Over 59.5,Pass,0.0,0.2,DraftKings
+2026-12-26,Illinois vs North Carolina,North Carolina -6.5,North Carolina -0.5,Illinois +6.5,High,47.5,49.0,Over 47.5,Low,6.1,1.6,DraftKings
+2026-12-24,Stanford vs Oregon State,Oregon State -1.5,Oregon State -6.5,Oregon State -1.5,High,64.5,66.5,Over 64.5,Low,5.1,2.0,DraftKings
+2027-01-03,Iowa State vs LSU,LSU -7,LSU -12,LSU -7,Medium,52.5,55.0,Over 52.5,Low,4.9,2.4,DraftKings
+2026-12-24,Liberty vs New Mexico,New Mexico +3,New Mexico -1.5,New Mexico +3,Medium,43.5,47.5,Over 43.5,Medium,4.7,4.2,DraftKings
+2026-12-26,James Madison vs Pittsburgh,Pittsburgh +5.5,James Madison -1,Pittsburgh +5.5,Medium,51.5,56.0,Over 51.5,Medium,4.6,4.5,DraftKings
+2027-01-01,BYU vs Georgia,Georgia -17.5,Georgia -13.5,BYU +17.5,Medium,49.5,49.5,Over 49.5,Pass,4.1,0.1,DraftKings
+2026-12-30,Louisville vs Auburn,Auburn -7.5,Auburn -3.5,Louisville +7.5,Medium,49.5,55.5,Over 49.5,High,3.8,6.1,DraftKings
+2026-12-26,Virginia vs Northwestern,Northwestern -2.5,Northwestern -6,Northwestern -2.5,Medium,43.5,47.0,Over 43.5,Medium,3.5,3.4,DraftKings
+2026-12-28,Army vs Virginia Tech,Virginia Tech -2.5,Virginia Tech -5.5,Virginia Tech -2.5,Medium,49.5,53.5,Over 49.5,Medium,3.0,4.0,DraftKings
+2026-12-21,Western Michigan vs Texas State,Texas State -13.5,Texas State -16,Texas State -13.5,Low,56.5,61.5,Over 56.5,High,2.6,5.1,DraftKings
+2026-12-28,Duke vs Arizona,Arizona -5.5,Arizona -7.5,Arizona -5.5,Low,51.5,51.5,Under 51.5,Pass,2.2,0.0,DraftKings
+2026-12-22,Delaware vs Miami (OH),Miami (OH) +3,Delaware -1,Miami (OH) +3,Low,55.5,55.5,Over 55.5,Pass,1.9,0.2,DraftKings
+2026-12-31,SMU vs UCLA,UCLA -4.5,UCLA -6.5,UCLA -4.5,Low,49.5,51.5,Over 49.5,Low,1.9,1.9,DraftKings
+2026-12-22,Toledo vs Georgia Southern,Georgia Southern -10.5,Georgia Southern -12.5,Georgia Southern -10.5,Low,53.5,48.5,Under 53.5,Medium,1.8,5.0,DraftKings
+2026-12-23,Louisiana vs Jacksonville State,Jacksonville State +3,Louisiana -1,Jacksonville State +3,Low,48.5,50.5,Over 48.5,Low,1.8,2.1,DraftKings
+2026-12-26,Marshall vs Central Michigan,Central Michigan +3.5,Marshall -1.5,Central Michigan +3.5,Low,47.5,45.5,Under 47.5,Low,1.8,1.9,DraftKings
+2026-12-19,South Dakota @ South Dakota State,South Dakota State -11.5,South Dakota State -10,South Dakota +11.5,Low,56.5,56.5,Over 56.5,Pass,1.7,0.0,DraftKings
+2026-12-19,Boise State @ Texas,Texas -18.5,Texas -20,Texas -18.5,Pass,51.5,54.5,Over 51.5,Low,1.3,3.0,DraftKings
+2026-12-27,Minnesota vs UCF,UCF -3,UCF -4.5,UCF -3,Pass,41.5,51.5,Over 41.5,High,1.3,10.0,DraftKings
+2026-12-31,Florida vs Nebraska,Nebraska +2.5,Florida -3.5,Florida -2.5,Pass,47.5,45.5,Under 47.5,Low,1.2,1.8,DraftKings
+2026-12-30,Houston vs Oregon,Oregon -3.5,Oregon -2.5,Houston +3.5,Pass,56.5,54.5,Under 56.5,Low,0.8,2.0,DraftKings
+2026-12-30,Penn State vs Kentucky,Kentucky -2.5,Kentucky -3.5,Kentucky -2.5,Pass,45.5,49.0,Over 45.5,Medium,0.8,3.3,DraftKings
+2027-01-02,Oklahoma vs Wisconsin,Wisconsin +3,Oklahoma -3.5,Oklahoma -3,Pass,37.5,38.5,Over 37.5,Pass,0.5,1.1,DraftKings
+2027-01-01,Baylor vs Missouri,Missouri -3,Missouri -3,Baylor +3,Pass,41.5,49.0,Over 41.5,High,0.2,7.6,DraftKings
+2027-01-02,Ohio vs North Dakota State,North Dakota State -10.5,North Dakota State -10.5,Ohio +10.5,Pass,44.5,51.0,Over 44.5,High,0.2,6.7,DraftKings
+2026-12-20,Stephen F. Austin @ Montana State,Montana State -7.5,Montana State -7.5,Montana State -7.5,Pass,61.5,59.5,Under 61.5,Low,0.1,1.8,DraftKings
+2026-12-24,Wyoming vs Tulane,Tulane +2.5,Wyoming -2.5,Tulane +2.5,Pass,45.5,43.5,Under 45.5,Low,0.0,2.2,DraftKings

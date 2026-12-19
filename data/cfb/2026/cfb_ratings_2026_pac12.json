@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 17, 2026 at 07:20 PM",
+  "last_updated": "December 19, 2026 at 06:53 PM",
   "season": 2026,
   "weeks": [
     1,
@@ -19,7 +19,7 @@
     15
   ],
   "league_average": 26.52,
-  "home_field": 2.76,
+  "home_field": 2.74,
   "fit_converged": true,
   "conference": "Pac-12",
   "teams": [
@@ -31,12 +31,12 @@
       "conference": "Pac-12",
       "record": "11-2",
       "games": 13,
-      "ovr_rating": 26.55,
-      "off_rating": 16.3,
+      "ovr_rating": 26.49,
+      "off_rating": 16.27,
       "off_rank": 3,
-      "def_rating": 10.26,
+      "def_rating": 10.23,
       "def_rank": 4,
-      "sos": 17.88,
+      "sos": 17.81,
       "sos_rank": 7
     },
     {
@@ -48,11 +48,11 @@
       "record": "7-5",
       "games": 12,
       "ovr_rating": 26.27,
-      "off_rating": 16.88,
+      "off_rating": 16.86,
       "off_rank": 2,
-      "def_rating": 9.39,
+      "def_rating": 9.41,
       "def_rank": 5,
-      "sos": 18.97,
+      "sos": 19.08,
       "sos_rank": 5
     },
     {
@@ -63,13 +63,13 @@
       "conference": "Pac-12",
       "record": "7-5",
       "games": 12,
-      "ovr_rating": 25.61,
-      "off_rating": 17.96,
+      "ovr_rating": 25.5,
+      "off_rating": 17.88,
       "off_rank": 1,
-      "def_rating": 7.64,
+      "def_rating": 7.62,
       "def_rank": 7,
-      "sos": 19.62,
-      "sos_rank": 3
+      "sos": 19.47,
+      "sos_rank": 4
     },
     {
       "ovr_rank": 4,
@@ -79,12 +79,12 @@
       "conference": "Pac-12",
       "record": "7-6",
       "games": 13,
-      "ovr_rating": 21.29,
-      "off_rating": 10.06,
+      "ovr_rating": 21.26,
+      "off_rating": 10.05,
       "off_rank": 5,
-      "def_rating": 11.24,
+      "def_rating": 11.21,
       "def_rank": 2,
-      "sos": 17.01,
+      "sos": 16.96,
       "sos_rank": 8
     },
     {
@@ -95,12 +95,12 @@
       "conference": "Pac-12",
       "record": "5-7",
       "games": 12,
-      "ovr_rating": 18.69,
-      "off_rating": 5.21,
+      "ovr_rating": 18.7,
+      "off_rating": 5.26,
       "off_rank": 8,
-      "def_rating": 13.48,
+      "def_rating": 13.44,
       "def_rank": 1,
-      "sos": 20.58,
+      "sos": 20.6,
       "sos_rank": 1
     },
     {
@@ -111,13 +111,13 @@
       "conference": "Pac-12",
       "record": "3-9",
       "games": 12,
-      "ovr_rating": 18.35,
-      "off_rating": 7.24,
+      "ovr_rating": 18.39,
+      "off_rating": 7.28,
       "off_rank": 7,
       "def_rating": 11.12,
       "def_rank": 3,
-      "sos": 19.56,
-      "sos_rank": 4
+      "sos": 19.64,
+      "sos_rank": 3
     },
     {
       "ovr_rank": 7,
@@ -127,12 +127,12 @@
       "conference": "Pac-12",
       "record": "6-7",
       "games": 13,
-      "ovr_rating": 16.9,
-      "off_rating": 7.88,
+      "ovr_rating": 16.92,
+      "off_rating": 7.9,
       "off_rank": 6,
       "def_rating": 9.02,
       "def_rank": 6,
-      "sos": 18.81,
+      "sos": 18.8,
       "sos_rank": 6
     },
     {
@@ -143,12 +143,12 @@
       "conference": "Pac-12",
       "record": "3-9",
       "games": 12,
-      "ovr_rating": 8.94,
-      "off_rating": 14.39,
+      "ovr_rating": 9.01,
+      "off_rating": 14.36,
       "off_rank": 4,
-      "def_rating": -5.45,
+      "def_rating": -5.35,
       "def_rank": 8,
-      "sos": 20.29,
+      "sos": 20.33,
       "sos_rank": 2
     }
   ]

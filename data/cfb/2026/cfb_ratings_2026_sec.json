@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 24, 2026 at 08:16 PM",
+  "last_updated": "December 26, 2026 at 07:07 PM",
   "season": 2026,
   "weeks": [
     1,
@@ -18,7 +18,7 @@
     14,
     15
   ],
-  "league_average": 26.53,
+  "league_average": 26.54,
   "home_field": 2.74,
   "fit_converged": true,
   "conference": "SEC",
@@ -31,12 +31,12 @@
       "conference": "SEC",
       "record": "12-1",
       "games": 13,
-      "ovr_rating": 51.47,
-      "off_rating": 25.24,
+      "ovr_rating": 51.37,
+      "off_rating": 25.2,
       "off_rank": 1,
-      "def_rating": 26.22,
+      "def_rating": 26.18,
       "def_rank": 1,
-      "sos": 27.97,
+      "sos": 27.95,
       "sos_rank": 16
     },
     {
@@ -47,12 +47,12 @@
       "conference": "SEC",
       "record": "11-3",
       "games": 14,
-      "ovr_rating": 43.77,
-      "off_rating": 19.87,
+      "ovr_rating": 43.58,
+      "off_rating": 19.77,
       "off_rank": 4,
-      "def_rating": 23.9,
+      "def_rating": 23.81,
       "def_rank": 3,
-      "sos": 34.27,
+      "sos": 34.07,
       "sos_rank": 1
     },
     {
@@ -63,12 +63,12 @@
       "conference": "SEC",
       "record": "10-3",
       "games": 13,
-      "ovr_rating": 42.17,
-      "off_rating": 18.19,
+      "ovr_rating": 42.11,
+      "off_rating": 18.16,
       "off_rank": 8,
-      "def_rating": 23.98,
+      "def_rating": 23.95,
       "def_rank": 2,
-      "sos": 28.92,
+      "sos": 28.89,
       "sos_rank": 14
     },
     {
@@ -79,12 +79,12 @@
       "conference": "SEC",
       "record": "10-3",
       "games": 13,
-      "ovr_rating": 41.79,
-      "off_rating": 21.23,
+      "ovr_rating": 41.73,
+      "off_rating": 21.19,
       "off_rank": 3,
-      "def_rating": 20.56,
+      "def_rating": 20.54,
       "def_rank": 6,
-      "sos": 29.18,
+      "sos": 29.14,
       "sos_rank": 12
     },
     {
@@ -95,12 +95,12 @@
       "conference": "SEC",
       "record": "7-5",
       "games": 12,
-      "ovr_rating": 40.79,
-      "off_rating": 19.16,
+      "ovr_rating": 40.72,
+      "off_rating": 19.12,
       "off_rank": 5,
-      "def_rating": 21.63,
+      "def_rating": 21.6,
       "def_rank": 4,
-      "sos": 29.85,
+      "sos": 29.8,
       "sos_rank": 10
     },
     {
@@ -111,12 +111,12 @@
       "conference": "SEC",
       "record": "8-4",
       "games": 12,
-      "ovr_rating": 39.95,
-      "off_rating": 21.63,
+      "ovr_rating": 39.89,
+      "off_rating": 21.59,
       "off_rank": 2,
-      "def_rating": 18.31,
+      "def_rating": 18.3,
       "def_rank": 10,
-      "sos": 30.46,
+      "sos": 30.42,
       "sos_rank": 6
     },
     {
@@ -127,12 +127,12 @@
       "conference": "SEC",
       "record": "8-4",
       "games": 12,
-      "ovr_rating": 37.35,
+      "ovr_rating": 37.37,
       "off_rating": 15.94,
       "off_rank": 11,
-      "def_rating": 21.42,
+      "def_rating": 21.43,
       "def_rank": 5,
-      "sos": 31.78,
+      "sos": 31.92,
       "sos_rank": 3
     },
     {
@@ -143,12 +143,12 @@
       "conference": "SEC",
       "record": "8-4",
       "games": 12,
-      "ovr_rating": 36.76,
-      "off_rating": 18.39,
+      "ovr_rating": 36.71,
+      "off_rating": 18.35,
       "off_rank": 7,
-      "def_rating": 18.38,
+      "def_rating": 18.36,
       "def_rank": 9,
-      "sos": 30.71,
+      "sos": 30.66,
       "sos_rank": 5
     },
     {
@@ -159,12 +159,12 @@
       "conference": "SEC",
       "record": "7-5",
       "games": 12,
-      "ovr_rating": 36.74,
-      "off_rating": 18.46,
+      "ovr_rating": 36.69,
+      "off_rating": 18.43,
       "off_rank": 6,
-      "def_rating": 18.28,
+      "def_rating": 18.26,
       "def_rank": 11,
-      "sos": 29.15,
+      "sos": 29.1,
       "sos_rank": 13
     },
     {
@@ -175,13 +175,13 @@
       "conference": "SEC",
       "record": "8-4",
       "games": 12,
-      "ovr_rating": 35.85,
-      "off_rating": 17.47,
+      "ovr_rating": 35.82,
+      "off_rating": 17.45,
       "off_rank": 9,
-      "def_rating": 18.38,
+      "def_rating": 18.37,
       "def_rank": 8,
-      "sos": 30.33,
-      "sos_rank": 8
+      "sos": 30.29,
+      "sos_rank": 7
     },
     {
       "ovr_rank": 11,
@@ -191,12 +191,12 @@
       "conference": "SEC",
       "record": "8-4",
       "games": 12,
-      "ovr_rating": 33.75,
-      "off_rating": 15.66,
+      "ovr_rating": 33.72,
+      "off_rating": 15.64,
       "off_rank": 12,
-      "def_rating": 18.1,
+      "def_rating": 18.08,
       "def_rank": 12,
-      "sos": 31.45,
+      "sos": 31.41,
       "sos_rank": 4
     },
     {
@@ -207,12 +207,12 @@
       "conference": "SEC",
       "record": "6-6",
       "games": 12,
-      "ovr_rating": 32.78,
-      "off_rating": 16.65,
+      "ovr_rating": 32.76,
+      "off_rating": 16.63,
       "off_rank": 10,
-      "def_rating": 16.13,
+      "def_rating": 16.14,
       "def_rank": 14,
-      "sos": 27.99,
+      "sos": 27.97,
       "sos_rank": 15
     },
     {
@@ -223,12 +223,12 @@
       "conference": "SEC",
       "record": "4-8",
       "games": 12,
-      "ovr_rating": 31.93,
-      "off_rating": 11.39,
+      "ovr_rating": 31.9,
+      "off_rating": 11.38,
       "off_rank": 16,
-      "def_rating": 20.54,
+      "def_rating": 20.51,
       "def_rank": 7,
-      "sos": 29.43,
+      "sos": 29.4,
       "sos_rank": 11
     },
     {
@@ -239,12 +239,12 @@
       "conference": "SEC",
       "record": "4-8",
       "games": 12,
-      "ovr_rating": 29.88,
-      "off_rating": 12.49,
+      "ovr_rating": 29.84,
+      "off_rating": 12.47,
       "off_rank": 15,
-      "def_rating": 17.39,
+      "def_rating": 17.37,
       "def_rank": 13,
-      "sos": 33.11,
+      "sos": 33.05,
       "sos_rank": 2
     },
     {
@@ -255,12 +255,12 @@
       "conference": "SEC",
       "record": "4-8",
       "games": 12,
-      "ovr_rating": 27.99,
-      "off_rating": 12.68,
+      "ovr_rating": 27.98,
+      "off_rating": 12.67,
       "off_rank": 14,
       "def_rating": 15.31,
       "def_rank": 15,
-      "sos": 30.28,
+      "sos": 30.26,
       "sos_rank": 9
     },
     {
@@ -271,13 +271,13 @@
       "conference": "SEC",
       "record": "5-7",
       "games": 12,
-      "ovr_rating": 27.67,
-      "off_rating": 13.38,
+      "ovr_rating": 27.65,
+      "off_rating": 13.36,
       "off_rank": 13,
       "def_rating": 14.29,
       "def_rank": 16,
-      "sos": 30.34,
-      "sos_rank": 7
+      "sos": 30.29,
+      "sos_rank": 8
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 26, 2026 at 07:07 PM",
+  "last_updated": "December 27, 2026 at 05:07 PM",
   "season": 2026,
   "weeks": [
     1,
@@ -18,8 +18,8 @@
     14,
     15
   ],
-  "league_average": 26.54,
-  "home_field": 2.74,
+  "league_average": 26.53,
+  "home_field": 2.75,
   "fit_converged": true,
   "conference": "Mountain West",
   "teams": [
@@ -31,12 +31,12 @@
       "conference": "Mountain West",
       "record": "12-2",
       "games": 14,
-      "ovr_rating": 23.47,
-      "off_rating": 10.09,
+      "ovr_rating": 23.31,
+      "off_rating": 9.99,
       "off_rank": 1,
-      "def_rating": 13.38,
+      "def_rating": 13.32,
       "def_rank": 1,
-      "sos": 10.93,
+      "sos": 10.76,
       "sos_rank": 9
     },
     {
@@ -47,12 +47,12 @@
       "conference": "Mountain West",
       "record": "10-3",
       "games": 13,
-      "ovr_rating": 20.03,
-      "off_rating": 8.44,
+      "ovr_rating": 19.94,
+      "off_rating": 8.4,
       "off_rank": 3,
-      "def_rating": 11.59,
+      "def_rating": 11.54,
       "def_rank": 2,
-      "sos": 11.43,
+      "sos": 11.39,
       "sos_rank": 7
     },
     {
@@ -63,12 +63,12 @@
       "conference": "Mountain West",
       "record": "10-3",
       "games": 13,
-      "ovr_rating": 18.85,
-      "off_rating": 7.83,
+      "ovr_rating": 18.74,
+      "off_rating": 7.79,
       "off_rank": 4,
-      "def_rating": 11.02,
+      "def_rating": 10.96,
       "def_rank": 3,
-      "sos": 9.09,
+      "sos": 9.0,
       "sos_rank": 10
     },
     {
@@ -79,12 +79,12 @@
       "conference": "Mountain West",
       "record": "9-4",
       "games": 13,
-      "ovr_rating": 17.56,
-      "off_rating": 9.05,
+      "ovr_rating": 17.43,
+      "off_rating": 8.97,
       "off_rank": 2,
-      "def_rating": 8.52,
+      "def_rating": 8.46,
       "def_rank": 7,
-      "sos": 13.35,
+      "sos": 13.19,
       "sos_rank": 3
     },
     {
@@ -95,12 +95,12 @@
       "conference": "Mountain West",
       "record": "8-5",
       "games": 13,
-      "ovr_rating": 13.74,
-      "off_rating": 3.9,
+      "ovr_rating": 13.65,
+      "off_rating": 3.83,
       "off_rank": 5,
-      "def_rating": 9.84,
+      "def_rating": 9.81,
       "def_rank": 5,
-      "sos": 11.22,
+      "sos": 11.05,
       "sos_rank": 8
     },
     {
@@ -111,12 +111,12 @@
       "conference": "Mountain West",
       "record": "5-7",
       "games": 12,
-      "ovr_rating": 11.9,
+      "ovr_rating": 11.87,
       "off_rating": 1.82,
       "off_rank": 8,
-      "def_rating": 10.08,
+      "def_rating": 10.05,
       "def_rank": 4,
-      "sos": 12.87,
+      "sos": 12.86,
       "sos_rank": 4
     },
     {
@@ -127,12 +127,12 @@
       "conference": "Mountain West",
       "record": "5-8",
       "games": 13,
-      "ovr_rating": 10.59,
-      "off_rating": 2.36,
+      "ovr_rating": 10.53,
+      "off_rating": 2.35,
       "off_rank": 7,
-      "def_rating": 8.22,
+      "def_rating": 8.18,
       "def_rank": 8,
-      "sos": 12.86,
+      "sos": 12.77,
       "sos_rank": 5
     },
     {
@@ -143,12 +143,12 @@
       "conference": "Mountain West",
       "record": "4-8",
       "games": 12,
-      "ovr_rating": 9.89,
+      "ovr_rating": 9.83,
       "off_rating": 0.19,
       "off_rank": 9,
-      "def_rating": 9.7,
+      "def_rating": 9.64,
       "def_rank": 6,
-      "sos": 12.12,
+      "sos": 12.02,
       "sos_rank": 6
     },
     {
@@ -159,12 +159,12 @@
       "conference": "Mountain West",
       "record": "1-11",
       "games": 12,
-      "ovr_rating": 4.4,
-      "off_rating": 2.43,
+      "ovr_rating": 4.47,
+      "off_rating": 2.45,
       "off_rank": 6,
-      "def_rating": 1.98,
+      "def_rating": 2.02,
       "def_rank": 9,
-      "sos": 16.04,
+      "sos": 16.13,
       "sos_rank": 1
     },
     {
@@ -175,12 +175,12 @@
       "conference": "Mountain West",
       "record": "1-11",
       "games": 12,
-      "ovr_rating": 0.8,
-      "off_rating": -0.99,
+      "ovr_rating": 0.82,
+      "off_rating": -0.98,
       "off_rank": 10,
       "def_rating": 1.79,
       "def_rank": 10,
-      "sos": 14.23,
+      "sos": 14.17,
       "sos_rank": 2
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 27, 2026 at 05:07 PM",
+  "last_updated": "December 31, 2026 at 09:04 PM",
   "season": 2026,
   "weeks": [
     1,
@@ -31,12 +31,12 @@
       "conference": "MAC",
       "record": "11-3",
       "games": 14,
-      "ovr_rating": 10.27,
-      "off_rating": 3.4,
+      "ovr_rating": 10.35,
+      "off_rating": 3.44,
       "off_rank": 2,
-      "def_rating": 6.87,
+      "def_rating": 6.91,
       "def_rank": 1,
-      "sos": 5.12,
+      "sos": 5.36,
       "sos_rank": 9
     },
     {
@@ -47,12 +47,12 @@
       "conference": "MAC",
       "record": "9-4",
       "games": 13,
-      "ovr_rating": 8.9,
-      "off_rating": 2.73,
+      "ovr_rating": 8.83,
+      "off_rating": 2.68,
       "off_rank": 4,
-      "def_rating": 6.18,
+      "def_rating": 6.15,
       "def_rank": 2,
-      "sos": 5.57,
+      "sos": 5.4,
       "sos_rank": 8
     },
     {
@@ -63,12 +63,12 @@
       "conference": "MAC",
       "record": "9-5",
       "games": 14,
-      "ovr_rating": 6.37,
-      "off_rating": 1.78,
+      "ovr_rating": 6.54,
+      "off_rating": 1.85,
       "off_rank": 5,
-      "def_rating": 4.59,
+      "def_rating": 4.69,
       "def_rank": 3,
-      "sos": 3.49,
+      "sos": 3.71,
       "sos_rank": 10
     },
     {
@@ -79,13 +79,13 @@
       "conference": "MAC",
       "record": "8-5",
       "games": 13,
-      "ovr_rating": 6.23,
-      "off_rating": 3.11,
+      "ovr_rating": 6.34,
+      "off_rating": 3.15,
       "off_rank": 3,
-      "def_rating": 3.12,
+      "def_rating": 3.19,
       "def_rank": 6,
-      "sos": 6.77,
-      "sos_rank": 5
+      "sos": 7.01,
+      "sos_rank": 4
     },
     {
       "ovr_rank": 5,
@@ -95,12 +95,12 @@
       "conference": "MAC",
       "record": "8-4",
       "games": 12,
-      "ovr_rating": 5.59,
-      "off_rating": 3.44,
+      "ovr_rating": 5.68,
+      "off_rating": 3.45,
       "off_rank": 1,
-      "def_rating": 2.15,
+      "def_rating": 2.23,
       "def_rank": 9,
-      "sos": 3.14,
+      "sos": 3.33,
       "sos_rank": 11
     },
     {
@@ -112,12 +112,12 @@
       "record": "6-7",
       "games": 13,
       "ovr_rating": 2.83,
-      "off_rating": -0.79,
+      "off_rating": -0.77,
       "off_rank": 6,
-      "def_rating": 3.62,
+      "def_rating": 3.6,
       "def_rank": 4,
-      "sos": 6.12,
-      "sos_rank": 6
+      "sos": 5.95,
+      "sos_rank": 7
     },
     {
       "ovr_rank": 7,
@@ -127,12 +127,12 @@
       "conference": "MAC",
       "record": "6-6",
       "games": 12,
-      "ovr_rating": 1.59,
-      "off_rating": -1.2,
+      "ovr_rating": 1.72,
+      "off_rating": -1.13,
       "off_rank": 8,
-      "def_rating": 2.79,
+      "def_rating": 2.85,
       "def_rank": 7,
-      "sos": 1.5,
+      "sos": 1.64,
       "sos_rank": 13
     },
     {
@@ -143,13 +143,13 @@
       "conference": "MAC",
       "record": "5-7",
       "games": 12,
-      "ovr_rating": 0.54,
-      "off_rating": -1.63,
+      "ovr_rating": 0.73,
+      "off_rating": -1.53,
       "off_rank": 9,
-      "def_rating": 2.17,
+      "def_rating": 2.27,
       "def_rank": 8,
-      "sos": 5.83,
-      "sos_rank": 7
+      "sos": 6.08,
+      "sos_rank": 6
     },
     {
       "ovr_rank": 9,
@@ -159,12 +159,12 @@
       "conference": "MAC",
       "record": "3-9",
       "games": 12,
-      "ovr_rating": 0.22,
-      "off_rating": -3.16,
+      "ovr_rating": 0.44,
+      "off_rating": -3.03,
       "off_rank": 11,
-      "def_rating": 3.38,
+      "def_rating": 3.47,
       "def_rank": 5,
-      "sos": 8.27,
+      "sos": 8.55,
       "sos_rank": 1
     },
     {
@@ -175,12 +175,12 @@
       "conference": "MAC",
       "record": "3-9",
       "games": 12,
-      "ovr_rating": -1.54,
-      "off_rating": -0.85,
+      "ovr_rating": -1.35,
+      "off_rating": -0.78,
       "off_rank": 7,
-      "def_rating": -0.69,
+      "def_rating": -0.57,
       "def_rank": 12,
-      "sos": 7.37,
+      "sos": 7.56,
       "sos_rank": 2
     },
     {
@@ -191,13 +191,13 @@
       "conference": "MAC",
       "record": "3-9",
       "games": 12,
-      "ovr_rating": -3.16,
-      "off_rating": -5.23,
+      "ovr_rating": -2.94,
+      "off_rating": -5.1,
       "off_rank": 13,
-      "def_rating": 2.07,
+      "def_rating": 2.16,
       "def_rank": 10,
-      "sos": 7.05,
-      "sos_rank": 4
+      "sos": 7.16,
+      "sos_rank": 3
     },
     {
       "ovr_rank": 12,
@@ -207,13 +207,13 @@
       "conference": "MAC",
       "record": "2-10",
       "games": 12,
-      "ovr_rating": -3.92,
-      "off_rating": -2.44,
+      "ovr_rating": -3.73,
+      "off_rating": -2.36,
       "off_rank": 10,
-      "def_rating": -1.49,
+      "def_rating": -1.37,
       "def_rank": 13,
-      "sos": 7.08,
-      "sos_rank": 3
+      "sos": 6.97,
+      "sos_rank": 5
     },
     {
       "ovr_rank": 13,
@@ -223,12 +223,12 @@
       "conference": "MAC",
       "record": "2-10",
       "games": 12,
-      "ovr_rating": -5.03,
-      "off_rating": -5.17,
+      "ovr_rating": -4.8,
+      "off_rating": -5.04,
       "off_rank": 12,
-      "def_rating": 0.14,
+      "def_rating": 0.25,
       "def_rank": 11,
-      "sos": 2.5,
+      "sos": 2.64,
       "sos_rank": 12
     }
   ]

@@ -1642,6 +1642,7 @@ Date,Home Team,Home Score,Away Team,Away Score,Neutral Site,ESPN Event ID
 2026-12-12,South Dakota State,33,Youngstown State,23,False,401934112
 2026-12-12,Stephen F. Austin,49,Austin Peay,25,False,401934114
 2026-12-13,Tarleton State,31,South Dakota,38,False,401934113
+2026-12-31,Nebraska,22,Florida,18,True,401874429
 2026-12-15,Tulsa,29,Kennesaw State,23,True,401874403
 2026-12-16,North Texas,44,Buffalo,35,True,401874404
 2026-12-17,Fresno State,38,South Alabama,7,True,401932016
@@ -1667,6 +1668,14 @@ Date,Home Team,Home Score,Away Team,Away Score,Neutral Site,ESPN Event ID
 2026-12-26,North Carolina,14,Illinois,35,True,401874419
 2026-12-26,Central Michigan,24,Marshall,41,True,401874420
 2026-12-27,UCF,24,Minnesota,3,True,401874422
+2026-12-28,Arizona,24,Duke,14,True,401915453
+2026-12-28,Virginia Tech,18,Army,34,True,401874423
+2026-12-30,Oregon,38,Houston,16,True,401874426
+2026-12-29,South Carolina,35,East Carolina,27,True,401874424
+2026-12-29,Clemson,21,Oklahoma State,44,True,401874425
+2026-12-31,Utah,35,Miami,18,True,401874299
+2026-12-30,Auburn,61,Louisville,17,True,401874427
+2026-12-30,Kentucky,20,Penn State,27,True,401874428
 2026-12-12,South Carolina State,34,Prairie View A&M,51,True,401874421
 2026-12-19,South Dakota State,38,South Dakota,14,False,401935634
 2026-12-20,Montana State,32,Stephen F. Austin,20,False,401935635
